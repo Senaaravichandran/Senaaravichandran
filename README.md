@@ -67,24 +67,6 @@ class SenaaravichandranA:
 <img src="https://img.shields.io/badge/AWS%20EC2%20%7C%20S3%20%7C%20Lambda-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 </p>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Senaaravichandran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=ffffff&border_radius=10&include_all_commits=true&count_private=true" height="175"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Senaaravichandran&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=ffffff&border_radius=10&langs_count=8" height="175"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=Senaaravichandran&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=FF6B6B&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=a9fef7&dates=888888&border_radius=10"/>
-
-</div>
-
----
-
 ## 📡 Connect
 
 <div align="center">
