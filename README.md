@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=SENAA%20RAVICHANDRAN%20A&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=⚛️%20Quantum-AI%20Engineer%20%7C%20🧠%20BCI%20Pioneer%20%7C%20🏆%209×%20Hackathon%20Champion&descSize=16&descColor=a9fef7&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=SENAA%20RAVICHANDRAN%20A&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%20AI-ML%20Engineer%20%7C%20%20%20%Blockchain - Quantum Computing20%7C%20🏆%209×%20Hackathon%20Champion&descSize=16&descColor=a9fef7&descAlignY=58" width="100%"/>
 
 <br/>
 
@@ -9,7 +9,7 @@
 <br/>
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=Senaaravichandran&label=⚡+Neural+Connections&color=00d4ff&style=flat-square&labelColor=0d1117" />
+<img src="https://komarev.com/ghpvc/?username=Senaaravichandran A&label=⚡+Neural+Connections&color=00d4ff&style=flat-square&labelColor=0d1117" />
 &nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Focus-Quantum%20%2B%20AI-blueviolet?style=flat-square&labelColor=0d1117" />
 &nbsp;&nbsp;
