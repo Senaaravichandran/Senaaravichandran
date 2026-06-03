@@ -4,17 +4,17 @@
 
 <br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=820&lines=🧠+Brainwave+Encryption+via+Quantum+Anyonic+Key+Exchange;⚛️+Quantum-AI+%7C+EEG+%7C+Spiking+Neural+Networks;🔐+98.33%25+Attack+Prediction+Accuracy+—+EvaSafe;🏆+9×+Hackathon+Champion+%7C+TCS+%7C+NIT+Trichy+%7C+VIT;🚀+LLMs+%7C+RAG+%7C+Agentic+AI+%7C+Computer+Vision;🔗+Blockchain+%7C+IPFS+%7C+Post-Quantum+Cryptography" alt="Typing SVG" /></a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=820&lines=Brainwave+Encryption+via+Quantum+Anyonic+Key+Exchange;Quantum-AI+%7C+EEG+%7C+Spiking+Neural+Networks;98.33%25+Attack+Prediction+Accuracy+%E2%80%94+EvaSafe;9%C3%97+Hackathon+Champion+%7C+TCS+%7C+NIT+Trichy+%7C+VIT;LLMs+%7C+RAG+%7C+Agentic+AI+%7C+Computer+Vision;Blockchain+%7C+IPFS+%7C+Post-Quantum+Cryptography)](https://git.io/typing-svg)
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Senaaravichandran&label=Profile+Views&color=00d4ff&style=flat-square&labelColor=0d1117" />
+![Profile Views](https://komarev.com/ghpvc/?username=Senaaravichandran&label=Profile+Views&color=00d4ff&style=flat-square&labelColor=0d1117)
 &nbsp;
-<img src="https://img.shields.io/badge/Wins-9×%20Hackathon%20🏆-FFD700?style=flat-square&labelColor=0d1117" />
+![Hackathon Wins](https://img.shields.io/badge/Wins-9%C3%97%20Hackathon%20%F0%9F%8F%86-FFD700?style=flat-square&labelColor=0d1117)
 &nbsp;
-<img src="https://img.shields.io/badge/Focus-AI%20·%20Blockchain%20·%20Quantum-blueviolet?style=flat-square&labelColor=0d1117" />
+![Focus](https://img.shields.io/badge/Focus-AI%20%C2%B7%20Blockchain%20%C2%B7%20Quantum-blueviolet?style=flat-square&labelColor=0d1117)
 &nbsp;
-<img src="https://img.shields.io/badge/Base-Puducherry%2C%20India%20🇮🇳-00d4ff?style=flat-square&labelColor=0d1117" />
+![Location](https://img.shields.io/badge/Base-Puducherry%2C%20India-00d4ff?style=flat-square&labelColor=0d1117)
 
 </div>
 
@@ -28,7 +28,7 @@ class SenaaravichandranA:
     focus = ["Generative AI · LLMs · RAG · Agentic AI",
              "Blockchain · IPFS · Post-Quantum Cryptography",
              "Quantum Computing · Anyonic Key Exchange · EEG · SNN"]
-    wins  = "9× Hackathon Champion — TCS, Wipro, NIT Trichy, VIT, SRM & more"
+    wins  = "9x Hackathon Champion — TCS, Wipro, NIT Trichy, VIT, SRM & more"
     motto = "I don't just build AI — I build AI that wins."
 ```
 
@@ -83,7 +83,7 @@ class SenaaravichandranA:
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Senaaravichandran&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=FF6B6B&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=a9fef7&dates=888888&border_radius=10"/>
+<img src="https://streak-stats.demolab.com/?user=Senaaravichandran&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=FF6B6B&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=a9fef7&dates=888888&border_radius=10"/>
 
 </div>
 
@@ -93,13 +93,13 @@ class SenaaravichandranA:
 
 <div align="center">
 
-<a href="mailto:senaaravichandran@gmail.com"><img src="https://img.shields.io/badge/Gmail-senaaravichandran-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+[![Gmail](https://img.shields.io/badge/Gmail-senaaravichandran-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:senaaravichandran@gmail.com)
 &nbsp;
-<a href="https://linkedin.com/in/senaa2407"><img src="https://img.shields.io/badge/LinkedIn-senaa2407-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-senaa2407-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/senaa2407)
 &nbsp;
-<a href="https://leetcode.com/Senaaravichandran"><img src="https://img.shields.io/badge/LeetCode-Senaaravichandran-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
+[![LeetCode](https://img.shields.io/badge/LeetCode-Senaaravichandran-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/Senaaravichandran)
 &nbsp;
-<a href="https://medium.com/@senaaravichandran"><img src="https://img.shields.io/badge/Medium-@senaaravichandran-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+[![Medium](https://img.shields.io/badge/Medium-%40senaaravichandran-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@senaaravichandran)
 
 <br/><br/>
 
