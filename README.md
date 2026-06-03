@@ -4,13 +4,9 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=820&lines=Brainwave+Encryption+via+Quantum+Anyonic+Key+Exchange;Quantum-AI+%7C+EEG+%7C+Spiking+Neural+Networks;98.33%25+Attack+Prediction+Accuracy+%E2%80%94+EvaSafe;9%C3%97+Hackathon+Champion+%7C+TCS+%7C+NIT+Trichy+%7C+VIT;LLMs+%7C+RAG+%7C+Agentic+AI+%7C+Computer+Vision;Blockchain+%7C+IPFS+%7C+Post-Quantum+Cryptography)](https://git.io/typing-svg)
-
-<br/>
-
 ![Profile Views](https://komarev.com/ghpvc/?username=Senaaravichandran&label=Profile+Views&color=00d4ff&style=flat-square&labelColor=0d1117)
 &nbsp;
-![Hackathon Wins](https://img.shields.io/badge/Wins-9%C3%97%20Hackathon%20%F0%9F%8F%86-FFD700?style=flat-square&labelColor=0d1117)
+![Hackathon Wins](https://img.shields.io/badge/Wins-9x%20Hackathon%20Champion-FFD700?style=flat-square&labelColor=0d1117)
 &nbsp;
 ![Focus](https://img.shields.io/badge/Focus-AI%20%C2%B7%20Blockchain%20%C2%B7%20Quantum-blueviolet?style=flat-square&labelColor=0d1117)
 &nbsp;
@@ -103,6 +99,6 @@ class SenaaravichandranA:
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
 </div>
