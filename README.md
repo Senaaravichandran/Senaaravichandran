@@ -1,6 +1,6 @@
 <div align="center">
 
-![Senaa](Senaa.jpg)
+![ASCII Portrait](ascii-portrait.svg)
 
 # Senaa
 
